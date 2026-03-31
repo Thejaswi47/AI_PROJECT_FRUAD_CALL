@@ -16,9 +16,9 @@ from google.genai import types
 # ==========================================
 # CONFIGURATION
 # ==========================================
-GEMINI_API_KEY = "AIzaSyDKLZU5iAF15vqu9ISmBHWIyhytCcbyhLA" 
-SENDER_EMAIL = "thej77763@gmail.com"
-SENDER_PASSWORD = "fouhrjorxobpduex" 
+GEMINI_API_KEY = API
+SENDER_EMAIL = MAIL
+SENDER_PASSWORD = PASS
 
 client = genai.Client(api_key=GEMINI_API_KEY)
 
